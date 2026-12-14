@@ -1,14 +1,15 @@
 # Copilot repository instructions
 
 **Status:** Implemented
-**Last Updated:** 2026-11-13
+**Last Updated:** 2026-12-14
 **Audience:** Coding agents
-**Last verified:** 2026-11-13 against `f905faf` plus the bootstrap changes
-**Code:** `.github/copilot-instructions.md`, `AGENTS.md`, `scripts/kb/check_kb.py`
+**Last verified:** 2026-12-14 against `d1ec210` plus the task checker
+**Code:** `.github/copilot-instructions.md`, `AGENTS.md`, `docs/AGENT_WORKFLOW.md`, `scripts/kb/check_task.py`, `scripts/kb/check_kb.py`
 
 Read and follow [`AGENTS.md`](../AGENTS.md) for the complete repository-wide agent workflow,
 and [`CONTRIBUTING.md`](../CONTRIBUTING.md) for development and design requirements.
 Use [docs/README.md](../docs/README.md) to find the knowledge base (KB).
+Follow the [agent workflow](../docs/AGENT_WORKFLOW.md) from the pre-edit contract through the final evidence check.
 
 ## Knowledge Base First (Required)
 

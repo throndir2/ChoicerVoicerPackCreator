@@ -1,15 +1,16 @@
 # Documentation map
 
 **Status:** Implemented
-**Last Updated:** 2026-11-13
+**Last Updated:** 2026-12-14
 **Audience:** Users, developers, and maintainers
-**Last verified:** 2026-11-13 against `25a1d36` plus the search evaluation changes
-**Code:** `AGENTS.md`, `.github/copilot-instructions.md`, `src/choicer_voicer_pack_creator/`, `MCP/`, `scripts/`, `installer/`, `Build-Portable.ps1`, `Build-Installer.ps1`
+**Last verified:** 2026-12-14 against `d1ec210` plus the task checker
+**Code:** `AGENTS.md`, `.github/copilot-instructions.md`, `scripts/kb/check_task.py`, `src/choicer_voicer_pack_creator/`, `MCP/`, `scripts/`, `installer/`, `Build-Portable.ps1`, `Build-Installer.ps1`
 
 ## Where knowledge lives
 
 - [User guide](USER_GUIDE.md) answers: How do I create, edit, save, and export a pack?
 - [Development guide](DEVELOPMENT.md) answers: How do I set up, build, validate, and release the application?
+- [Coding agent workflow](AGENT_WORKFLOW.md) answers: How do I record a task, check evidence, resume work and verify a merge?
 - [Cleanup guide](CLEANUP.md) answers: Which generated files can I remove, and how?
 - [Application code map](CODE_MAP.md) answers: Which source and test files own each feature, including revisions, caption alignment, and BandIt isolation?
 - [Release notes for 1.3.9](RELEASE_NOTES_1.3.9.md) answer: What changed in 1.3.9, and what work was deferred? Historical.
@@ -29,6 +30,6 @@ The bundled MCP help is in `src/choicer_voicer_pack_creator/resources/mcp-help.m
 - `src/choicer_voicer_pack_creator/_bandit/` contains the optional BandIt model files and their provenance.
 - `src/choicer_voicer_pack_creator/resources/` contains bundled help, model configuration, and license notices.
 - `MCP/` contains the MCP client setup guide; MCP server code is in the Python package.
-- `scripts/` contains build support, packaged smoke checks, and external validation tools. `scripts/kb/` owns the local KB checker and its focused tests.
+- `scripts/` contains build support, packaged smoke checks, and external validation tools. `scripts/kb/` owns the local KB and task checkers and their tests.
 - `tests/` contains the automated tests.
 - `installer/` and the root `Build-*.ps1` scripts create the Windows packages.
